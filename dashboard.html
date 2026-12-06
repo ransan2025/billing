@@ -996,7 +996,7 @@ return {cents,money,day,validDate,days,events,ledger,ageing,invoiceBalance,settl
 if(typeof module!=='undefined'&&module.exports)module.exports=RanSanLedger;
 
 // Customer-scoped v8 API. Keep this URL aligned with your deployed Code.gs.
-const API_URL='https://script.google.com/macros/s/AKfycbzK_W7qpFUA6rTE-POSzqc7nV6gE4JmMl_A_NM76VW6wmtR9MI-5yOv5H6ISHypElVA/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbwG7A8VIgSWLg0ELeo1QrdHEHhuWlPoFO5_QYFUQfl3_PyYSO0pTVPgOmqA39zF9fZF9A/exec';
 const $=id=>document.getElementById(id),money=v=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(v)||0);
 const storage={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}},remove(k){try{sessionStorage.removeItem(k)}catch(e){}}};
 function linkParts(url){const h=new URLSearchParams(url.hash.slice(1)),q=url.searchParams;return {token:h.get('token')||q.get('token'),env:h.get('env')||q.get('env')}}
